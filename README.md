@@ -1,6 +1,6 @@
-# 🐟 أسماك أبو عمار — BahrTheme WordPress Theme
+# 🐟 BahrTheme — Seafood & Fish Market WordPress Theme
 
-[![Live Site](https://img.shields.io/badge/Live%20Site-aboammar.site.je-ea580c?style=for-the-badge&logo=google-chrome&logoColor=white)](https://aboammar.site.je/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-ea580c?style=for-the-badge&logo=google-chrome&logoColor=white)](https://aboammar.site.je/)
 [![WordPress](https://img.shields.io/badge/WordPress-Theme-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://wordpress.org/)
 [![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
@@ -8,17 +8,17 @@
 
 🌐 **الموقع المباشر (Live Website):** [https://aboammar.site.je/](https://aboammar.site.je/)
 
-![Asmak Abu Ammar Preview](./screenshot.png)
+![BahrTheme Preview](./screenshot.png)
 
 ---
 
 ## 📖 نظرة عامة (Overview)
 
-**BahrTheme** هو قالب ووردبريس مخصص بالكامل (Custom Mobile-First & RTL Arabic WordPress Theme) تم بناؤه خصيصاً لمحل ومطعم **أسماك أبو عمار — أفضل اختيار** (الورديان، الإسكندرية).
+**BahrTheme** هو قالب ووردبريس مخصص بالكامل (Custom Mobile-First & RTL Arabic WordPress Theme) مصمم لمطاعم ومحلات الأسماك والمأكولات البحرية.
 
 يجمع القالب بين:
 1. **واجهة عملاء سريعة وموجهة للموبايل (Thumbs-First Storefront):** تصفح الأسعار اليومية، البحث الفوري، والطلب المباشر عبر **واتساب** أو **الهاتف** بضغطة واحدة.
-2. **لوحة إدارة منيو ذكية (`منيو أبو عمار`):** لإدارة الأصناف والأسعار اليومية من الموبايل، استيراد الأسعار من **الصور بالذكاء الاصطناعي (Gemini Vision AI)** أو من **رسائل الواتساب**، وتصدير **صورة منيو رسمية (PNG)** أو **منيو نصي جاهز للواتساب**.
+2. **لوحة إدارة منيو ذكية (`إدارة المنيو`):** لإدارة الأصناف والأسعار اليومية من الموبايل، استيراد الأسعار من **الصور بالذكاء الاصطناعي (Gemini Vision AI)** أو من **رسائل الواتساب**، وتصدير **صورة منيو رسمية (PNG)** أو **منيو نصي جاهز للواتساب**.
 
 ---
 
@@ -99,7 +99,7 @@ bahrtheme/
    ```text
    wp-content/themes/bahrtheme
    ```
-2. فعّل القالب من لوحة تحكم ووردبريس: **المظهر ← قوالب ← أسماك أبو عمار**.
+2. فعّل القالب من لوحة تحكم ووردبريس: **المظهر ← قوالب ← BahrTheme**.
 3. **(اختياري) إعداد مفتاح Gemini API للاستيراد من الصور:**
    - يمكنك إدخاله مباشرة من نافذة **استيراد من صورة / نص** داخل لوحة إدارة المنيو.
    - أو تعريفه بشكل آمن داخل ملف `wp-config.php`:
