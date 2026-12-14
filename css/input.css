@@ -1,0 +1,215 @@
+@import "tailwindcss";
+
+@source "../*.php";
+@source "../inc/*.php";
+@source "../js/*.js";
+
+/* Local Self-Hosted Cairo Variable Font (Zero External 3rd-Party Dependencies) */
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url('../fonts/cairo-arabic.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+08E3-08FF, U+FB50-FDFF, U+FE70-FEFC;
+}
+
+@font-face {
+  font-family: 'Cairo';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url('../fonts/cairo-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC;
+}
+
+/* Metric-matched fallback for Cairo (exact WOFF2 ascent 1303 / descent -571 / UPM 1000) to prevent font-swap CLS */
+@font-face {
+  font-family: 'Cairo Fallback';
+  font-style: normal;
+  font-weight: 300 900;
+  src: local('Noto Sans Arabic'), local('Noto Naskh Arabic'), local('Geeza Pro'), local('Segoe UI'), local('Tahoma'), local('Arial');
+  ascent-override: 130.3%;
+  descent-override: 57.1%;
+  line-gap-override: 0%;
+  size-adjust: 100%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+08E3-08FF, U+FB50-FDFF, U+FE70-FEFC;
+}
+
+@font-face {
+  font-family: 'Cairo Fallback';
+  font-style: normal;
+  font-weight: 300 900;
+  src: local('Roboto'), local('Segoe UI'), local('Tahoma'), local('Arial');
+  ascent-override: 130.3%;
+  descent-override: 57.1%;
+  line-gap-override: 0%;
+  size-adjust: 100%;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC;
+}
+
+@theme {
+  --font-cairo: 'Cairo', 'Cairo Fallback', 'Segoe UI', Tahoma, system-ui, -apple-system, sans-serif;
+  --color-primary: #ea580c;
+  --color-primary-dark: #c2410c;
+  --color-primary-light: #fff7ed;
+  --color-navy: #0b1528;
+  --color-navy-light: #16243d;
+}
+
+body {
+    font-family: 'Cairo', 'Cairo Fallback', 'Segoe UI', Tahoma, system-ui, -apple-system, sans-serif;
+    direction: rtl;
+    text-align: right;
+    background-color: #f8fafc;
+    color: #1e293b;
+    overflow-x: hidden;
+}
+
+/* Custom smooth scroll */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+}
+
+/* Mobile Touch & Safe Area Polish */
+a, button, summary {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+    display: none;
+}
+
+.mobile-safe-bottom {
+    padding-bottom: max(0.625rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .floating-whatsapp,
+    .whatsapp-ripple-ring,
+    .pulse-green {
+        animation: none !important;
+    }
+}
+
+@media (hover: none) {
+    .product-card:hover {
+        box-shadow: none;
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Pill buttons active styling */
+.pill-option {
+    transition: all 0.15s ease-in-out;
+}
+.pill-option.active {
+    background-color: #0f172a !important;
+    color: #ffffff !important;
+    border-color: #0f172a !important;
+}
+
+/* Filter Tab active state */
+.filter-tab {
+    transition: all 0.2s ease-in-out;
+}
+.filter-tab.active {
+    background-color: #ea580c !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 14px 0 rgba(234, 88, 12, 0.39);
+}
+
+/* Glowing dot animation */
+@keyframes pulse-dot {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.4;
+        transform: scale(1.3);
+    }
+}
+.pulse-green {
+    animation: pulse-dot 1.8s infinite ease-in-out;
+}
+
+/* Floating WhatsApp Moving Animation */
+@keyframes floating-around {
+    0% {
+        transform: translate(0px, 0px) rotate(0deg);
+    }
+    20% {
+        transform: translate(-3px, -7px) rotate(-5deg);
+    }
+    40% {
+        transform: translate(4px, -11px) rotate(4deg);
+    }
+    60% {
+        transform: translate(5px, -4px) rotate(-3deg);
+    }
+    80% {
+        transform: translate(-2px, -6px) rotate(3deg);
+    }
+    100% {
+        transform: translate(0px, 0px) rotate(0deg);
+    }
+}
+
+@keyframes whatsapp-ripple {
+    0% {
+        transform: scale(0.9);
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+    }
+    70% {
+        transform: scale(1.15);
+        box-shadow: 0 0 0 16px rgba(16, 185, 129, 0);
+    }
+    100% {
+        transform: scale(0.9);
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+    }
+}
+
+.floating-whatsapp {
+    animation: floating-around 6s ease-in-out infinite;
+}
+
+.floating-whatsapp:hover {
+    animation-play-state: paused;
+}
+
+.whatsapp-ripple-ring {
+    animation: whatsapp-ripple 2.2s infinite cubic-bezier(0.4, 0, 0.6, 1);
+}
+
+/* Menu Poster styling */
+.poster-grid-cell {
+    position: relative;
+    transition: all 0.2s ease-in-out;
+}
+.poster-grid-cell:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
