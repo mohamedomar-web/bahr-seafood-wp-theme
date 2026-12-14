@@ -6,9 +6,9 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Gemini AI](https://img.shields.io/badge/Gemini%202.5%20Flash-Vision%20AI-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 
-🌐 **الموقع المباشر (Live Website):** [https://aboammar.site.je/](https://aboammar.site.je/)
+🌐 **المعاينة المباشرة (Live Demo):** اضغط **[هنا](https://aboammar.site.je/)** لمعاينة القالب مباشرة.
 
-![BahrTheme Preview](./screenshot.png)
+![BahrTheme](./images/bahrtheme-banner.svg)
 
 ---
 
@@ -45,7 +45,7 @@
 - **تفريغ الكاش تلقائياً:** يدعم WP Super Cache وLiteSpeed Cache وW3 Total Cache وWP Rocket وWordPress Object Cache عند الحفظ.
 
 ### 3. تحسين محركات البحث المحلي (`inc/seo.php`)
-- عناوين صفحات مخصصة، وسوم Open Graph وTwitter Cards، ووسوم الموقع الجغرافي (الورديان، الإسكندرية).
+- عناوين صفحات مخصصة، وسوم Open Graph وTwitter Cards، ووسوم الموقع الجغرافي (Local SEO).
 - بيانات مهيكلة **Schema.org JSON-LD** لـ `SeafoodRestaurant` و`FAQPage`.
 
 ---
@@ -115,9 +115,9 @@ bahrtheme/
 
 ---
 
-## 🌐 الموقع المباشر (Live Website)
+## 🌐 المعاينة المباشرة (Live Demo)
 
-🔗 **[https://aboammar.site.je/](https://aboammar.site.je/)**
+🔗 اضغط **[هنا لمعاينة القالب مباشرة](https://aboammar.site.je/)**
 
 ## 👨‍💻 المطور (Author)
 

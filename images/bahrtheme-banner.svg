@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06101f"/>
+      <stop offset="55%" stop-color="#0d2240"/>
+      <stop offset="100%" stop-color="#071529"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="600" fill="url(#bg)"/>
+
+  <!-- Subtle Geometric Concentric Arcs -->
+  <circle cx="600" cy="250" r="240" fill="none" stroke="#1e3a5f" stroke-width="1" stroke-opacity="0.45"/>
+  <circle cx="600" cy="250" r="340" fill="none" stroke="#1e3a5f" stroke-width="1" stroke-opacity="0.28"/>
+
+  <!-- Bottom Wave Ribbons -->
+  <path d="M0 500 Q 300 455 600 500 T 1200 500 L 1200 600 L 0 600 Z" fill="url(#wave)"/>
+  <path d="M0 535 Q 300 495 600 535 T 1200 535 L 1200 600 L 0 600 Z" fill="#040b16" fill-opacity="0.6"/>
+
+  <!-- Minimalist Seafood Emblem Badge -->
+  <rect x="540" y="105" width="120" height="120" rx="28" fill="#0f2342" stroke="url(#accent)" stroke-width="3"/>
+  <path d="M570 165 C585 142, 618 142, 635 165 C618 188, 585 188, 570 165 Z" fill="url(#accent)"/>
+  <path d="M570 165 L555 150 L555 180 Z" fill="#f59e0b"/>
+  <circle cx="618" cy="161" r="4" fill="#06101f"/>
+  <path d="M562 197 Q 581 189 600 197 T 638 197" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Brand Wordmark -->
+  <text x="600" y="305" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" fill="#ffffff" letter-spacing="-1">
+    Bahr<tspan fill="#f59e0b">Theme</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="355" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#94a3b8" letter-spacing="0.5">
+    Mobile-First Seafood &amp; Fish Market WordPress Theme
+  </text>
+
+  <!-- Feature Pills -->
+  <g font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#e2e8f0">
+    <rect x="330" y="395" width="150" height="38" rx="19" fill="#0f2342" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="405" y="420" text-anchor="middle">RTL Arabic</text>
+
+    <rect x="505" y="395" width="190" height="38" rx="19" fill="#0f2342" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="600" y="420" text-anchor="middle">Tailwind CSS v4</text>
+
+    <rect x="720" y="395" width="170" height="38" rx="19" fill="#0f2342" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="805" y="420" text-anchor="middle">Gemini Vision AI</text>
+  </g>
+</svg>
