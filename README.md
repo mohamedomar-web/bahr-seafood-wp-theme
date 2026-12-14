@@ -118,3 +118,7 @@ bahrtheme/
 ## 🌐 الموقع المباشر (Live Website)
 
 🔗 **[https://aboammar.site.je/](https://aboammar.site.je/)**
+
+## 👨‍💻 المطور (Author)
+
+- **[Mohamed Omar](https://github.com/mohamedomar-web)**
